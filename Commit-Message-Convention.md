@@ -1,4 +1,4 @@
-####### Format of the commit message
+###### Format of the commit message
 
     <type>(<scope>): <subject> <BLANK LINE> <body> <BLANK LINE> <footer>
 
