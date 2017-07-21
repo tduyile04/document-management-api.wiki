@@ -1,12 +1,12 @@
 #PR Naming
 
-#<story-id> story description
+```#<story-id> story description```
 
-Example
+### Example
 
 ```#869522144 Build HQ for meetings```
 
-```#PR Description Template (Markdown)```
+#PR Description Template (Markdown)
 
 The description should contain the following headings and the related content:
 
