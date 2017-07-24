@@ -4,7 +4,9 @@
 
 Any line cannot be longer than a 100 characters, meaning be concise.
 
-**Subject line** ```<type>``` should be:
+**Subject line** 
+
+```<type>``` should be:
 
 feature
 bug
@@ -14,6 +16,8 @@ refactor
 documentation
 style
 test
+
+
 ```<scope>``` should be something specific to the commit change. For example:
 
 costume
@@ -21,6 +25,8 @@ flight
 fighting-style
 fan-base
 logo and so on.
+
+
 ```<subject>``` text should:
 
 use present tense: "save" not "saved" or "saving"
